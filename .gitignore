@@ -1,0 +1,15 @@
+# Model checkpoints (too large for GitHub)
+models/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
